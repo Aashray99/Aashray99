@@ -36,14 +36,13 @@ I am a CEH-certified cybersecurity professional passionate about threat detectio
 | [SQL Injection Research](https://github.com/Aashray99/sql-injection-research-paper) | Research paper on 2,847 CVEs + 542 new 2025 disclosures |
 | [Broken Authentication](https://github.com/Aashray99/broken-authentication-testing) | Brute force and session hijacking on DVWA |
 | [Command Injection](https://github.com/Aashray99/dvwa-command-injection) | Direct and blind command injection on DVWA |
-
 | [Brute Force Attack Lab](https://github.com/Aashray99/brute-force-attack-lab) | Controlled authentication security lab |
 | [Reconnaissance](https://github.com/Aashray99/information-gathering-recon) | Information gathering and attack surface discovery |
-| AI-Augmented SOC Lab | Splunk, Sysmon, Zeek, LogAI and Shuffle SOAR |
-| Active Directory Security Capstone | Windows Server 2022, SMB, LDAP and security event correlation |
-| AI-Assisted Red Team Assessment | Perimeter assessment and hardening recommendations |
-| Malware Analysis & Attack Simulation | Controlled static and dynamic analysis with VirusTotal and TCPView |
-| bWAPP Command Injection | OS command injection assessment in a vulnerable training application |
+| [AI-Augmented SOC Lab](https://github.com/Aashray99/ai-augmented-soc-lab) | Splunk, Sysmon, Zeek, LogAI and Shuffle SOAR |
+| [Active Directory Security Capstone](https://github.com/Aashray99/active-directory-security-capstone) | Windows Server 2022, SMB, LDAP and security event correlation |
+| [AI-Assisted Red Team Assessment](https://github.com/Aashray99/ai-assisted-red-team-assessment) | Perimeter assessment and hardening recommendations |
+| [Malware Analysis & Attack Simulation](https://github.com/Aashray99/malware-analysis-attack-simulation) | Controlled static and dynamic analysis with VirusTotal and TCPView |
+| [bWAPP Command Injection](https://github.com/Aashray99/bwapp-command-injection-vapt) | OS command injection assessment in a vulnerable training application |
 
 ---
 
