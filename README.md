@@ -1,77 +1,58 @@
-# 👋 Hi, I'm Aashray Lath
+# Aashray Lath
 
-## Cybersecurity Professional | CEH | Bug Bounty Hunter | SOC Analyst Aspirant
+`Security Researcher / Ethical Hacker / CEH`
 
----
+I'm a Computer Science graduate working across offensive and defensive security. I enjoy pulling apart web applications, understanding why security controls fail, and figuring out how to fix them.
 
-### 🛡️ About Me
+I hunt bugs on Bugcrowd, build security labs and document what I learn. Currently open to SOC, VAPT and security consulting roles.
 
-I am a CEH-certified cybersecurity professional passionate about threat detection, penetration testing, and defensive security. I have hands-on experience in both offensive and defensive security, including bug bounty discoveries on **Tesla** and **TripAdvisor**.
+## Projects
 
-- 🔍 Currently seeking **L1 SOC Analyst** role
-- 🎯 Active bug bounty hunter on **Bugcrowd**
-- 📝 Published research on **SQL Injection vulnerabilities** (542+ CVEs analyzed)
-- 🛠️ Experienced with **Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit**
+### Offensive security
 
----
-
-### 🔧 Technical Skills
-
-| Category | Skills |
-|----------|--------|
-| **Vulnerability Assessment** | VAPT, SQL Injection, XSS, IDOR, Command Injection, Broken Authentication, API Security |
-| **Tools** | Burp Suite, Nmap, Metasploit, Nessus, Wireshark, OWASP ZAP, Gobuster, Subfinder |
-| **Languages** | Python, SQL, Bash |
-| **Platforms** | Kali Linux, Ubuntu, Windows, Windows Server 2022, VMware, Docker |
-| **Defensive Security** | Splunk SIEM, Sysmon, Zeek, Shuffle SOAR, LogAI, MITRE ATT&CK, IDS/IPS, iptables, Honeypots, fail2ban |
-
----
-
-### 📂 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| [Linux Honeypot](https://github.com/Aashray99/linux-honeypot-ip-blocking) | Deployed honeypot with fail2ban, iptables, and SSH hardening |
-| [VAPT Report](https://github.com/Aashray99/vulnerability-assessment-pentest) | Comprehensive VAPT with 6 flags captured |
-| [SQL Injection Research](https://github.com/Aashray99/sql-injection-research-paper) | Research paper on 2,847 CVEs + 542 new 2025 disclosures |
-| [Broken Authentication](https://github.com/Aashray99/broken-authentication-testing) | Brute force and session hijacking on DVWA |
-| [Command Injection](https://github.com/Aashray99/dvwa-command-injection) | Direct and blind command injection on DVWA |
-| [Brute Force Attack Lab](https://github.com/Aashray99/brute-force-attack-lab) | Controlled authentication security lab |
+| Project | Focus |
+|---|---|
+| [VAPT Assessment](https://github.com/Aashray99/vulnerability-assessment-pentest) | Full-cycle lab pentest, six flags captured |
+| [Red Team Assessment](https://github.com/Aashray99/ai-assisted-red-team-assessment) | AI-assisted perimeter assessment with Metasploit and Nikto |
+| [Active Directory Capstone](https://github.com/Aashray99/active-directory-security-capstone) | Windows Server 2022, SMB, LDAP and security event correlation |
+| [bWAPP Command Injection](https://github.com/Aashray99/bwapp-command-injection-vapt) | OS command injection assessment and remediation |
+| [DVWA Command Injection](https://github.com/Aashray99/dvwa-command-injection) | Direct and blind command injection |
+| [Broken Authentication](https://github.com/Aashray99/broken-authentication-testing) | Authentication and session security |
+| [Brute Force Lab](https://github.com/Aashray99/brute-force-attack-lab) | Authentication security testing |
 | [Reconnaissance](https://github.com/Aashray99/information-gathering-recon) | Information gathering and attack surface discovery |
-| [AI-Augmented SOC Lab](https://github.com/Aashray99/ai-augmented-soc-lab) | Splunk, Sysmon, Zeek, LogAI and Shuffle SOAR |
-| [Active Directory Security Capstone](https://github.com/Aashray99/active-directory-security-capstone) | Windows Server 2022, SMB, LDAP and security event correlation |
-| [AI-Assisted Red Team Assessment](https://github.com/Aashray99/ai-assisted-red-team-assessment) | Perimeter assessment and hardening recommendations |
-| [Malware Analysis & Attack Simulation](https://github.com/Aashray99/malware-analysis-attack-simulation) | Controlled static and dynamic analysis with VirusTotal and TCPView |
-| [bWAPP Command Injection](https://github.com/Aashray99/bwapp-command-injection-vapt) | OS command injection assessment in a vulnerable training application |
 
----
+### Defensive security
 
-### 🏆 Bug Bounty Highlights
+| Project | Focus |
+|---|---|
+| [AI-Augmented SOC](https://github.com/Aashray99/ai-augmented-soc-lab) | Splunk, Sysmon, Zeek, LogAI and Shuffle SOAR |
+| [Linux Honeypot](https://github.com/Aashray99/linux-honeypot-ip-blocking) | SSH hardening, fail2ban and automated IP blocking |
+| [Malware Analysis](https://github.com/Aashray99/malware-analysis-attack-simulation) | Controlled attack simulation, VirusTotal and TCPView |
 
-- **Tesla** - Discovered IDOR vulnerability in Tesla API (Bugcrowd)
-- **TripAdvisor** - Discovered IDOR in GraphQL endpoint (Bugcrowd)
+### Research
 
----
+[SQL Injection Research](https://github.com/Aashray99/sql-injection-research-paper) — Analysis of 2,847 CVEs and 542 disclosures from 2025.
 
-### 📜 Certifications
+## Bug bounty
 
-- Certified Ethical Hacker (CEH) - EC-Council
-- Certified Cybersecurity Technician (CCT) - EC-Council
+Security research on **Bugcrowd**.
 
----
+- **Tesla:** API access control and IDOR research.
+- **TripAdvisor:** GraphQL access control and IDOR research.
 
-### 📫 Contact Me
+## Toolkit
 
-- 📧 Email: aashraylath99@gmail.com
-- 🔗 LinkedIn: [linkedin.com/in/aashray-lath](https://linkedin.com/in/aashray-lath)
-- 🐙 GitHub: [github.com/Aashray99](https://github.com/Aashray99)
+**Offensive:** Burp Suite, Nmap, Metasploit, Nessus, Nikto, OWASP ZAP, Gobuster, Subfinder  
+**Defensive:** Splunk, Sysmon, Zeek, Shuffle SOAR, LogAI, Wireshark, fail2ban, iptables, IDS/IPS  
+**Enterprise:** Active Directory, Windows Server 2022, LDAP, SMB, Kerberos, MITRE ATT&CK  
+**Environment:** Kali Linux, Ubuntu, Windows, VMware, Docker  
+**Languages:** Python, Bash, SQL
 
----
+## Certifications
 
-### 📊 GitHub Stats
+**CEH** — Certified Ethical Hacker, EC-Council  
+**CCT** — Certified Cybersecurity Technician, EC-Council
 
-![Aashray's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aashray99&show_icons=true&theme=dark)
+## Contact
 
----
-
-*"Defense in depth is not just a strategy - it's a mindset."*
+[Email](mailto:aashraylath99@gmail.com) · [LinkedIn](https://linkedin.com/in/aashray-lath)
