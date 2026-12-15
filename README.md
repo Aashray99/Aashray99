@@ -1,6 +1,6 @@
 # Aashray Lath
 
-`Security Researcher / Ethical Hacker / CEH`
+`Security Researcher / Ethical Hacker / CEH v12`
 
 I'm a Computer Science graduate working across offensive and defensive security. I enjoy pulling apart web applications, understanding why security controls fail, and figuring out how to fix them.
 
@@ -50,9 +50,13 @@ Security research on **Bugcrowd**.
 
 ## Certifications
 
-**CEH** — Certified Ethical Hacker, EC-Council  
+**CEH v12** — Certified Ethical Hacker, EC-Council  
 **CCT** — Certified Cybersecurity Technician, EC-Council
 
 ## Contact
 
 [Email](mailto:aashraylath99@gmail.com) · [LinkedIn](https://linkedin.com/in/aashray-lath)
+
+---
+
+*“Defense in depth is not just a strategy — it's a mindset.”*
